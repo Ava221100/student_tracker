@@ -1,0 +1,23 @@
+body {
+    font-family: Arial;
+    width: 800px;
+    margin: auto;
+}
+
+header {
+    text-align: center;
+}
+
+nav a {
+    margin-right: 15px;
+    text-decoration: none;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+td, th {
+    padding: 10px;
+}
